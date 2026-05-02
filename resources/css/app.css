@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --color-primary: #16a34a;
+    --color-primary-dark: #15803d;
+    --color-secondary: #0ea5e9;
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+    }
+}
